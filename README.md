@@ -12,7 +12,7 @@ A brief introduction to Google Colab and the Gemini assistant. It includes simpl
 
 Introduces a basic data analysis workflow with Pandas: loading and cleaning data, calculating statistics, creating derived columns, and grouping results. It also includes examples of correlation, plotting, a linear projection of solar generation, and a k-NN classification demonstration.
 
-**Before running it on the virtual machine, upload the dataset [`energia_solar_consumption.csv`](./dataset/energia_solar_consumption.csv) from this repository.** The notebook currently uses the path `sample_data/orange_energia_solar_consumption_v11.csv`; if you upload the file with its original name or to a different folder, update the notebook's `dataset` variable to point to the correct location. Some cells also show an alternative for querying data from BigQuery.
+**Before running it on the virtual machine, upload the dataset [`energia_solar_consumption.csv`](./dataset/energia_solar_consumption.csv) from this repository.** The notebook currently uses the path `sample_data/energia_solar_consumption.csv`; if you upload the file with its original name or to a different folder, update the notebook's `dataset` variable to point to the correct location. Some cells also show an alternative for querying data from BigQuery.
 
 ### [`plotly_for_numpy_and_pandas.ipynb`](./notebooks/plotly_for_numpy_and_pandas.ipynb)
 
